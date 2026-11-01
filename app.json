@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "CircleCrop",
+    "name": "Circle Cut",
     "slug": "CircleCrop",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -8,6 +8,7 @@
     "scheme": "circlecrop",
     "userInterfaceStyle": "light",
     "ios": {
+      "bundleIdentifier": "com.sriyog.circlecrop",
       "icon": "./assets/expo.icon"
     },
     "android": {
@@ -57,9 +58,7 @@
         "expo-media-library",
         {
           "savePhotosPermission": "Allow Circle Crop to save your cropped image.",
-          "granularPermissions": [
-            "photo"
-          ]
+          "granularPermissions": ["photo"]
         }
       ]
     ],
