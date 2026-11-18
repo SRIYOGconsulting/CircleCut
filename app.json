@@ -9,12 +9,12 @@
     "userInterfaceStyle": "light",
     "ios": {
       "bundleIdentifier": "com.sriyog.circlecrop",
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/images/icon.png"
     },
     "android": {
       "package": "com.sriyog.circlecrop",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#FFFFFF",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
@@ -51,15 +51,15 @@
       [
         "expo-image-picker",
         {
-          "cameraPermission": "Allow Circle Crop to use your camera to take a photo.",
-          "photosPermission": "Allow Circle Crop to access your photos so you can crop them.",
+          "cameraPermission": "Allow Circle Cut to use your camera to take a photo.",
+          "photosPermission": "Allow Circle Cut to access your photos so you can crop them.",
           "microphonePermission": false
         }
       ],
       [
         "expo-media-library",
         {
-          "savePhotosPermission": "Allow Circle Crop to save your cropped image.",
+          "savePhotosPermission": "Allow Circle Cut to save your cropped image.",
           "granularPermissions": ["photo"]
         }
       ]
