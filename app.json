@@ -8,11 +8,11 @@
     "scheme": "circlecrop",
     "userInterfaceStyle": "light",
     "ios": {
-      "bundleIdentifier": "com.sriyog.circlecrop",
+      "bundleIdentifier": "com.circlecut",
       "icon": "./assets/images/icon.png"
     },
     "android": {
-      "package": "com.sriyog.circlecrop",
+      "package": "com.circlecut",
       "adaptiveIcon": {
         "backgroundColor": "#FFFFFF",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
